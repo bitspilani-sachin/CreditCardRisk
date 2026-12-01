@@ -14,4 +14,5 @@ EMBEDDING_API_KEY: sk-ucwh-7vEEfPHRit6WNtNjPhtq4IPmWM7zTmyk1Wfx6iQt8Ka
 EMBEDDING_MODEL: bge-small-en-v1.5
 
 3. As mentioned in step #2, copy the vm06-ca.crt and vm02-ca.crt files in /content/ folder 
-4. Select Run All
+4. ALso, copy risk_category_llm_comparison_test_cases.xlsx in /content
+5. Select Run All
